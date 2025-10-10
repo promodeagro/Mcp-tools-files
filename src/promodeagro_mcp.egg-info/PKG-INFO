@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: promodeagro-mcp
+Version: 0.1.0
+Summary: Promodeagro MCP tools and servers
+Author: mohd-sohail
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: bcrypt>=5.0.0
+Requires-Dist: boto3>=1.40.48
+Requires-Dist: fastapi>=0.118.2
+Requires-Dist: pyyaml>=6.0.3
+Requires-Dist: rich>=14.1.0
+Requires-Dist: uvicorn>=0.37.0
